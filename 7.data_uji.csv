@@ -1,0 +1,344 @@
+index,reviewId,ulasan,aspects,sentimen,catatan
+1,Ci9DQUlRQUNvZENodHljRjlvT21zMVdVa3dPVFZEV1dNMFlsbHVjWEF4T0hoeWFFRRAB,"Gak ada masalah sma makanan atau pelayanan. Yng jadi masalah sistem parkir bqrunya, karcis hilang denda 22ribu, gila butuh duid bgt jasa parkirnya",['SA'],negatif,Keluhan utama pada sistem/biaya parkir; makanan & pelayanan disebut tanpa masalah namun tidak dibahas rinci
+2,Ci9DQUlRQUNvZENodHljRjlvT25ObFVsRlNURVJVY1ZOamVHeHJXV0kzYUhsNlFtYxAB,Salah satu cabang mie gacoan yang buka 24jm di malang. Menyediakan tempat yg sangat oke dan juga aeshtetic. Termasuk luas juga meski tidak seluas gacoan yang lainnya. Untuk harga memang sedikit berbeda karena mungkin tempatnya juga bagus itu lah yaa.. tp gapapaa karena memang sebanding juga. Apalagi pas di atas bisa sambil lihat view jalanan yg ga kalah bagus.,['SA'],positif,
+3,Ci9DQUlRQUNvZENodHljRjlvT20xeGRVUk9lR1ZzVlc5dVdFOUdWMjVtUkhScU1uYxAB,tempat nyaman dan pelayanan ramah cepat,"['SQ', 'SA']",positif,
+4,Ci9DQUlRQUNvZENodHljRjlvT2xwSFNXNVhjM0ptYlZOdVNIa3lWRGRCTVhVNU9VRRAB,Makanan sedap.. Mi pedas indonesia utk dicuba..,[],positif,"Hanya membahas rasa makanan, di luar cakupan SQ/SA"
+5,ChZDSUhNMG9nS0VJQ0FnTURJdHFma2ZnEAE,"Makanannya enak, affordable, tapi sayangnya antrinya lama.",['SQ'],negatif,Keluhan pada antrian; rasa & harga di luar cakupan SQ/SA
+6,ChdDSUhNMG9nS0VJQ0FnSUQzc0xEeTZnRRAB,"makanannya enakk bgtt, layanan mantepp. Suasana baru beda sama gacoan lainnya🤩","['SQ', 'SA']",positif,
+7,Ci9DQUlRQUNvZENodHljRjlvT201NFl6VnRSVzFQYUV0M2FuVnFTMnM0YWxWWlpFRRAB,"The taste of the fried noodles is delicious and consistent, professional service.",['SQ'],positif,Rasa mie di luar cakupan SQ/SA
+8,ChdDSUhNMG9nS0VJQ0FnSUMzcXJTemd3RRAB,Service oke makanan cepet tapi jorok,"['SQ', 'SA']",negatif,"""Makanan cepet"" ditafsirkan sbg kecepatan penyajian (SQ); ""jorok"" soal kebersihan (SA)"
+9,ChZDSUhNMG9nS0VJQ0FnTURJc19iQ0lREAE,"ketika saya take away makanan, saya mesan gacoan level 3 malah dikasih mie hompimpa lv 0, dan saya tidak memesan air putih namun dikasih air putih 2, dan saya memesan 2 udang keju + 1 lumpia udanh, yang datang hanya 2 udang keju, tetapi yang lumpia udang sempat saya cek karena terlihat hanya datang 2 box jadi sempat untuk diperbaiki dan diberikan lumpia udang kepada saya, namun mie gacoan saya tetap salah",['SQ'],negatif,Kesalahan pesanan berulang (reliability)
+10,ChZDSUhNMG9nS0VKamIxOUhkdU9uNFZREAE,"Tempatnya nyaman sekali, pelayanannya juga luar biasa. Semoga selalu dipertahankan dan bisa membuat konsumennya betah","['SQ', 'SA']",positif,
+11,ChZDSUhNMG9nS0VJQ0FnSUQzd3A2U1JBEAE,Sistem pembayaran dan pengambilan tolong disamakan saja sama gacoan cabang lain. Karena kalau dibedakan antrian makin panjang,['SQ'],negatif,Saran perbaikan sistem pembayaran & antrian
+12,Ci9DQUlRQUNvZENodHljRjlvT2xOcFVHdEZSbTF6Y25aSlNuSlFYMHBhYm1obGFVRRAB,Rasa enak tempat nyaman  Ramah Ramah Terbaik,"['SQ', 'SA']",positif,Rasa di luar cakupan
+13,ChdDSUhNMG9nS0VJQ0FnTURRX29Qb3dnRRAB,"Awal masuk gada pegawai, kasir juga gada emang si saya kesana jam 4 subuh, emang gada ya yang jaga kasir?
+saya mau take away eh ternyata udah gabisa tpi yang saya masalahin attitude pegawai bad banget, ada 2 orang cewe cowo, saya nanya baik² ""permisi kak, kalau take away gimana ya"" tpi yang respon cuma yang cowo aja yang cewe membelakangi saya dan ttp makan dengan santai padahal ada costumer yang tanya. aduhh gimana yaaa???, saya tanya baik baik tpi di jawab ga enak bngettt, kalau yang cowo oke lah beliau masi respon pertanyaan saya dengan baik, tpi yang cewe ga banget deh, masa ada costumer tanya malah asik makan. bad attitude",['SQ'],negatif,Tidak ada kasir & sikap pegawai buruk saat ditanya
+14,Ci9DQUlRQUNvZENodHljRjlvT2pKUmVrYzRhVlpqUWxwalZHdG1UVTlFUmswMlUyYxAB,"layanan nga sangat baik, makanan matang sesuai pokok nya bintang 5 deh",['SQ'],positif,Kematangan makanan di luar cakupan
+15,ChZDSUhNMG9nS0VJQ0FnSUR2MWNYX1dREAE,"Maaf ya saya kasih rating 3, karena agak kecewa dg pelayanan. Pertama, ada siomay yg agak hancur salah 1, saya minta tukar malah disewotin, padahal masih di lokasi pengambilan dimsum. Kedua, saya pesan aneka dimsum 5 tempat, ternyata g habis karena kenyang. Kan sayang klo mubazir. Mo sy bungkus, minta kakak² 1 tempat untuk bungkus dimsum. Jawabannya suruh bawa dimsum yg mau dibungkus dan antri di kasir. Mana kasirnya ada antrian banyak buat pesan menu. Kok ribet banget, yaudah dimsum sisa sy bungkus pake tisu saja.. 😪",['SQ'],negatif,Penanganan komplain & proses pengambilan dimsum
+16,ChZDSUhNMG9nS0VPYnJ3ZWlMNkpLdWFBEAE,"Pelayanan bagus dan ramah, Mienya enak",['SQ'],positif,Rasa mie di luar cakupan
+17,ChdDSUhNMG9nS0VMWFl6ZEwxLW9MR3ZRRRAB,Gacoan yang paling bersih menurut saya ...topp,['SA'],positif,
+18,ChZDSUhNMG9nS0VNVEUzb3lTX05mN0hBEAE,"enak bngt buat makan, trs servicenya juga cepet",['SQ'],positif,"Rasa ""enak"" di luar cakupan"
+19,ChdDSUhNMG9nS0VJQ0FnSUMzdDdYbHhBRRAB,"sejauh ini tempatnya enak, luas, adem juga, rame sih tapi nunggunya ga lama soalnya karyawan’nya gc","['SQ', 'SA']",positif,
+20,ChdDSUhNMG9nS0VJQ0FnSUN2a09USmtRRRAB,"Kok bisa sekelas gacoan kyk gini,di gigit ada jackpot nya wkw,di dalam udang kejunya masa ada kawat cuci piring gila sih,untung ke gigit separuh gatau deh kalau lgsg semua ku hap,gimana kalau yang makan anak kecil??
+
+Sebagai pecinta udang keju kecewa sih karena setiap makan ke gacoan cabang mana pun pesenya udang keju,jadi pikir dua kali kalau pesen udang kejunya!
+
+Pelayanan jutek lagi,mohon ya lebih di tingkatkan udah restonya bagus tapi kualitas n pelayanannya 0!!",['SQ'],negatif,"Benda asing (kawat) dlm makanan = isu keamanan pangan, di luar cakupan SQ/SA; pelayanan jutek termasuk SQ"
+21,Ci9DQUlRQUNvZENodHljRjlvT2tZNGVEbDFRbkpNYWpVMWJteE9MV1Y1Um5VNFoxRRAB,"kalian harus cobain kesini sihh, ada yg baru escream kesukaan ciwi'",[],positif,"Rekomendasi menu baru, di luar cakupan SQ/SA"
+22,Ci9DQUlRQUNvZENodHljRjlvT2w5b1EzcHlNVkIzWkVFNFlsYzRhVVptV1RsVVlXYxAB,"beli duluan ,antri duluan malah ga selesai selesai ,ditandain diserobot 7 orang ,alasan pesen lebih dr 10 harusnya siapa yg dlu itu yg di duluin orang sama sama antriii",['SQ'],negatif,"Antrian diserobot, ketidakadilan urutan layanan"
+23,Ci9DQUlRQUNvZENodHljRjlvT2pGNU9UbDNUbG80ZEhsQ2VXOXJORlIxT0ZoYVJYYxAB,"recommend bgt, ramah dikantong, tempatnya bersih, enak lah pokonya 🤩",['SA'],positif,Harga & rasa di luar cakupan
+24,Ci9DQUlRQUNvZENodHljRjlvT2pSdWRFazRWMDF6VG1SYVVXWjNjREZXZGt0RlUxRRAB,"mie nya enak, dimsumnya juga enak terutama udang kejunya sama lemon teanya enak, tempatnya sejuk, pelayanan nya bagus","['SQ', 'SA']",positif,Rasa di luar cakupan
+25,ChZDSUhNMG9nS0VJQ0FnTURJeXJ1Rk5BEAE,"Cukup Nyaman, Tapi Antriannya Lumayan Panjang, Jadi Harap Bersabar","['SQ', 'SA']",negatif,Antrian panjang jadi keluhan dominan meski tempat dinilai nyaman
+26,Ci9DQUlRQUNvZENodHljRjlvT2pCNmFUUkJaMFo0UlRCWExUWlRjWEUyYUc0elYxRRAB,"Makanan nya enak,tempat nya bersih,parkiran luas tempat nyaman",['SA'],positif,Rasa makanan di luar cakupan
+27,Ci9DQUlRQUNvZENodHljRjlvT2xrelYzcGpNVFppUzNOd05HOUlUbEF3Y1dOSVFXYxAB,"tutup sementara tidak bisa pesan online, tidak bagus sema sekali
+gak ngerti apa dsni laper malah tutup sementara kenapa gak tutup selamanya aja!",[],negatif,"Keluhan penutupan sementara/operasional toko, di luar cakupan definisi SQ/SA"
+28,Ci9DQUlRQUNvZENodHljRjlvT2tKbU4ycFNVRlJzV0c1bU9XSXpiM1ZXTmtseFYzYxAB,Gacoan Satu²nya di kota malang ojol parkir gratis.,['SA'],positif,Fasilitas parkir gratis
+29,ChZDSUhNMG9nS0VJQ0FnTUNJNk1XekNREAE,Suasananya nyaman dn hrg terjangkau,['SA'],positif,Harga di luar cakupan
+30,ChdDSUhNMG9nS0VJQ0FnSUR2NFkzMy1nRRAB,"First time cobain yg lagi viral
+Alhamdulillah untuk pegawainya ramah² dan helpfull
+Untuk harganya standart gacoan tapi lebih mahal dikit dibanding gacoan biasanya
+Disini tuh enaknya self service jd ga nunggu lama²
+Gausa khawatir kehabisan tempat karena kursi dan mejanya banyak
+Di lt 2 nanti ada yg ngarahin kita duduk
+Mas² yg ngebersihin jg supergercep
+Kalo soal kebersihan jgn diragukan👍
+
+Kalo utk rasa kembali ke selera masing²
+menurutku  enak² aja, aku pesan lvl 2 udh kerasa pedesnya, minumannya ga terlalu manis, dimsumnya anget","['SQ', 'SA']",positif,Harga & rasa di luar cakupan
+31,Ci9DQUlRQUNvZENodHljRjlvT2pKVWJXVmlTbXhKWlZwdUxYbE1ORzFWYTFCSGFIYxAB,"Menurut gacoan suhat ini tempatnya paling best, servenya juga beda dari tempat lain, dan yang aku suka disini tu ada sunday ice creamnya","['SQ', 'SA']",positif,Menu es krim di luar cakupan
+32,Ci9DQUlRQUNvZENodHljRjlvT2s5S2NqVlZUM28wWTJrM1l6aExNRGRCV0dsTWRtYxAB,"Yah seperti biasa klo makanan ga pake komplain ya klo gacoan
+Disini servicenya top juga
+Eskrim murmer
+Pokoknya gacoan mah wes cocok banget buat dompet mengempis ya 🤣",['SQ'],positif,"Makanan, es krim & harga di luar cakupan"
+33,Ci9DQUlRQUNvZENodHljRjlvT2tSWmJEazRkV3BoYVdVMVgyeGZjbFZDWlZoQ1lWRRAB,"Udang keju terlalu asin
+Lumpia udang juga asin",[],negatif,"Keluhan rasa (keasinan), di luar cakupan SQ/SA"
+34,ChdDSUhNMG9nS0VJQ0FnTURJbWFEWHd3RRAB,"Makanannya enak aku suka, tempat luas, diatas bisa liat view suhat",['SA'],positif,Rasa makanan di luar cakupan
+35,Ci9DQUlRQUNvZENodHljRjlvT2pKcVNuQTJkV0V0UkRkNlRrTTBOMmxUZURoUlVuYxAB,"pelayanannya ramah dan gercep, mantap!!",['SQ'],positif,
+36,Ci9DQUlRQUNvZENodHljRjlvT2xGcmNuUldSM0ZuVDFaWk1rTm1ibGhWZVd4UGMwRRAB,pelayan baik dan tempatnya bersih,"['SQ', 'SA']",positif,
+37,Ci9DQUlRQUNvZENodHljRjlvT2xkRlRVeGthMHRKYjB4RVlXWk1iVjlwUmkxUFYyYxAB,"Suasananya bagus dan nyaman. Mienya enak dan medok, pelayanan nya ramah dan cepat.","['SQ', 'SA']",positif,Rasa mie di luar cakupan
+38,ChdDSUhNMG9nS0VJQ0FnSUN2c0xxTzZRRRAB,"Ga pedes kayak di gacoan lain, kurang fresh, mi terlalu benyek, karyawan banyak tapi mau minta tolong di suruh sendiri, malah banyak bercandanya daripada kerja",['SQ'],negatif,Rasa/tekstur mie di luar cakupan
+39,ChdDSUhNMG9nS0VJQ0FnTURJN3IzX3hnRRAB,Pelayanan cepet pokoknya best lah,['SQ'],positif,
+40,Ci9DQUlRQUNvZENodHljRjlvT21GUVUwTjFObUpvYUc0dGFXcGpZM0ZrWkRsdloxRRAB,"Pelayanan ramah, tempat bersih okeey bgt","['SQ', 'SA']",positif,
+41,Ci9DQUlRQUNvZENodHljRjlvT20wemJqWk1SbFJETlZSNmVFMXdRbUl3TlRWQ1QzYxAB,"mari kita review yaa, okee dari tempatnya pun sangatt nyaman yaa untuk makan dan santai disini, dan ga pengap juga, sirkulasi udara yang bagus juga, per meja juga jaraknya juga ndak terlalu dekat, jadi masih ada privacy dengan orang lain juga
+
+kemudian pelayanannya memuaskan juga, kasirnya ramah dan menjelaskan cukup informatif tentang menu yang ditawarkan, kemudian di tiap pos nya juga gercepp pelayanannya, jadi ga ngantri lama juga, kebetulan sih memang gak lagi ramai juga
+
+lanjutt dari rasa nya, kemarin pesan level 2 sih, untuk tingkat level pedesnya sih pas yaa sesuai di lv 2 , tp kadang ga konsisten wkwk tergantung dr yg masak kali ya, tapi so far tiap kali pesan, ntah dine in atau delivery order itu sesuai tingkatan levelnya kok, enakk maniss pedass sesuai namanya, mi gacoan , kalo yang mi hompimpa gurihh asin pedes, tp lagi suka makan yg mi gacoan
+
+dan dari harga pun WORTH IT! tauu donggg pastinya xixii
+
+so far semuaa okeee! 👌 terdebestt lah tempat nyaman, mi nya enak, harga worth it, pelayanan baik dan gercep ✨
+pertahankan terus yaa tim gacoan! 😍✨","['SQ', 'SA']",positif,Rasa & harga di luar cakupan
+42,ChZDSUhNMG9nS0VJQ0FnSUN2c1ktM1ZnEAE,"Cabang gacoan dengan pelayanan tercepat, ada dimsum baru baru disini. Seperti biasa, sediakan uang parkir.","['SQ', 'SA']",positif,Info kebutuhan uang parkir bersifat netral/informatif
+43,ChdDSUhNMG9nS0VJQ0FnSUN2cU9ybm5RRRAB,Kalau boleh saran mie nya jangan ke asinan ya soale tdi dpt keasinan semua,[],negatif,"Saran soal rasa (keasinan), di luar cakupan SQ/SA"
+44,ChZDSUhNMG9nS0VJQ0FnSURYcDVpRUVnEAE,"dimsum udang keju kecut, waktu di komplain crew malah defend gamau salah. te mangan wes gamood mas🥴",['SQ'],negatif,Rasa dimsum di luar cakupan; fokus SQ pada respons staf saat komplain
+45,Ci9DQUlRQUNvZENodHljRjlvT2tGdGFYWnBlVlJvUTNGck9IcHJSMmhUU1ZGcWRVRRAB,"pelayanannya ramaahh, terus penyajian makanannya juga cepat langsung jadi pas kita selesai pesan, top🫰🏻",['SQ'],positif,
+46,Ci9DQUlRQUNvZENodHljRjlvT2tWMU5UbHlSbEY0YjBKdFJEWTNlbUZoTkZGME1IYxAB,Mie gacoan enak dan nyaman buat makan,['SA'],positif,"Rasa mie di luar cakupan; ""nyaman buat makan"" ditafsirkan sbg kenyamanan tempat"
+47,Ci9DQUlRQUNvZENodHljRjlvT2pjNVowNXBRbTkyUmtOVE5GQjRTVlJRTlRRNWJrRRAB,"Baru pertama kesini. Petugas sangat help full.
+Minuman saya jatuh. Langsung diganti baru .
+So service excellent
+Sukses selalu mie gacoan suhat",['SQ'],positif,
+48,Ci9DQUlRQUNvZENodHljRjlvT25aSE1EazVlV1JaT0hCMWJYWnpXVlZ0VkVGcGExRRAB,Sangat enak dan kakak nya ramah dan cantik ganteng🤙🤙🤙😘😘,['SQ'],positif,Rasa di luar cakupan
+49,ChdDSUhNMG9nS0VJQ0FnSUR2ek4zZXFnRRAB,"pelayanannya sangat bagus, pesanannya juga cepat datang dan ramah ramah juga",['SQ'],positif,
+50,Ci9DQUlRQUNvZENodHljRjlvT2sxVVNrSlNWMFZrUlVObGVVOUhZbFo0VDFJM1JFRRAB,"Mantap, masaknya cepet jago semua chefnya",['SQ'],positif,Kecepatan & keahlian masak ditafsirkan sbg kompetensi staf (SQ)
+51,ChdDSUhNMG9nS0VKZVZwcjNYLXBpMjRBRRAB,ya mosok makeup an digae rasan² didelok i ga enak kro crew gacoane rwek..,['SQ'],negatif,"Bahasa Jawa, interpretasi terbatas; tampak keluhan sikap crew"
+52,Ci9DQUlRQUNvZENodHljRjlvT2pkbWEySklSREUzVTJSSGJIZGFhM0Z5VDNKQlZWRRAB,Makanan dan minumannya enakk. Tempatnya nyaman dan bersih. Harganya murahh. Pelayanannya baguss.,"['SQ', 'SA']",positif,Makanan & harga di luar cakupan
+53,Ci9DQUlRQUNvZENodHljRjlvT21WSVJUWmZjMjF0TTFwRVNWRkxWbkl3Y0VFek1WRRAB,saya pesan gacoan level 6 yang datang malah 2,['SQ'],negatif,Kesalahan jumlah pesanan (reliability)
+54,Ci9DQUlRQUNvZENodHljRjlvT2tKNVRGZGZaM2hZVjJwM09GVllTV3BtY0VjMmNHYxAB,"Gacoan yg di Suhat tempatnya lebih nyaman, luas juga di lantai atas 👍",['SA'],positif,
+55,Ci9DQUlRQUNvZENodHljRjlvT21WWmVYTTNNM1l6TUVkNmRETnBaMlZaWkhneVQzYxAB,baru kali ini nemu mie gacoan yg cepet banget pelayanannya. bersih dan fresh banget.,"['SQ', 'SA']",positif,"""Fresh"" (rasa) di luar cakupan"
+56,Ci9DQUlRQUNvZENodHljRjlvT2paU1UwcE9iM2h5Vm5jNWQwMUlNMFUzZVRaSVYwRRAB,"Tempat bersih dan nyaman 👍
+Pelayanan cepet, ga harus nunggu lama2 buat makan 👍","['SQ', 'SA']",positif,
+57,Ci9DQUlRQUNvZENodHljRjlvT2xKa1V6WkNRMHN0UVcweE5GUTNiVjgyVGsxd1MxRRAB,"Nyaman, makanan enak, pelayanan ramah","['SQ', 'SA']",positif,Makanan di luar cakupan
+58,ChZDSUhNMG9nS0VOUFNwWmJxN3NLZFlREAE,"seru sekali tempatnya nyaman, pegawainya ramah makananya enak dan juga harga nya affordable","['SQ', 'SA']",positif,Makanan & harga di luar cakupan
+59,Ci9DQUlRQUNvZENodHljRjlvT2taMmRERmZRUzF4T1RSVVVWZHVNSEJwYlMxWVptYxAB,"rasa enak dan murah cocok dengan kantong pelajar, mantap",[],positif,"Rasa & harga, di luar cakupan SQ/SA"
+60,Ci9DQUlRQUNvZENodHljRjlvT2t0eGNYTTJWbWN5WmxFNVZFNXNNRTR5VmxjMFNIYxAB,"Tempatnya luas bersih dan nyaman, pelayananya baik dan cepat tidak perlu menunggu lama.","['SQ', 'SA']",positif,
+61,Ci9DQUlRQUNvZENodHljRjlvT201aFZERlNhR3hrWmpnelJ6RXlWMHRmZUZGbE1rRRAB,"Pelayanan the best
+Makanan enak",['SQ'],positif,Makanan di luar cakupan
+62,Ci9DQUlRQUNvZENodHljRjlvT2psMVVuUlRjSGRpZDFOS1NVWklZelEzVVRORU9YYxAB,"Sebagai pelanggan gacoan dan saya juga orang dapur gacoan suhat sebelah dikici orang kitchen nya kurang konsisten saya pesan rasa hambar cuma pedas saja yang kemarin pesan lv 4 pedasnya ga ada malah manis
+Tolong buat kepala dapurnya atau atasan lainnya di perbaiki lagi men power dapurnya biar rasa konsisten terutama untuk shift malam ini karena masakan plug and play terlalu muda tetapi masih beda2 rasa",['SQ'],negatif,Level pedas tidak konsisten dgn pesanan (reliability); rasa umum di luar cakupan
+63,Ci9DQUlRQUNvZENodHljRjlvT2xGQlF6Z3RPRlp1WDFsWlNuWldlRTAwZVRaRk0wRRAB,"pertama kali kesini, tempatnya bagus. aesthetic, nyaman lah pokoknya. buruan kesini😍😋",['SA'],positif,
+64,Ci9DQUlRQUNvZENodHljRjlvT2tkVVVWWXpZa3RUWTNBNVgyUnhNVzlEWjJwUFIyYxAB,"Gacoan disini tempatnya 2 lantai, parkirannya luas, ada Dikici di sebelahnya, bisa beli sesuatu disebelah dan dimakan disini begitu pula sebaliknya, kalau malam juga kadang bisa liat orang balapliar unik pokoknya ni tempat...",['SA'],positif,
+65,ChdDSUhNMG9nS0VJQ0FnSUR2c292TmpBRRAB,Tempet nya cosie bangett paling best tetep udang keju and es krim nya,['SA'],positif,Udang keju & es krim di luar cakupan
+66,Ci9DQUlRQUNvZENodHljRjlvT25wNk0xWmtSR1JFVVdaNWRHNTFTR2RmUTNaeExWRRAB,bestt pelayanan ramah&cepat pertahankan yashh🫶🏻🫶🏻,['SQ'],positif,
+67,ChdDSUhNMG9nS0VJT1JtLXFoM01uYWxRRRAB,pelayanan cepat karyawan ramah dan gercep,['SQ'],positif,
+68,Ci9DQUlRQUNvZENodHljRjlvT21Oa01HSkpVVWxXY3pNNFFVRjBXVWc0V1hKV1pGRRAB,"Pelayanan bagus, sistemnya juga enak langsung dibawa
+Top pokoknya",['SQ'],positif,
+69,ChdDSUhNMG9nS0VJQ0FnSUMzNnFXaHB3RRAB,"Tempat antrinya kotor sekali, gak pernah di bersihkan sama sekali, pegawainya kebanyakan bercanda, udang keju nya dingin gak panas gacoannya juga kurang beras lebih enak gacoan tempat lain, pembayaran cepat kalau space pegawai dan customer lebih berjarak, tolong lain kali di perbaiki lagi konsep modern tapi antrinya manual. 🙏 Tolong beli alat pembasmi nyamuk banyak nyamuk apalagi lantai 1. Sistem AC kurang berasa.","['SQ', 'SA']",negatif,"Kebersihan tempat, nyamuk, AC (SA); sikap pegawai & pembayaran (SQ); rasa udang keju di luar cakupan"
+70,Ci9DQUlRQUNvZENodHljRjlvT2tKT05rbG9kV3RWYlZkc2JuQkRNV2h4TFdkeGExRRAB,"Tempat nya bersih, aman. Kamar mandi juga bersih. 👍🏻👍🏻👍🏻",['SA'],positif,
+71,ChdDSUhNMG9nS0VJQ0FnSURYd2NYSjBnRRAB,"Tempatnya bagus, pelayanan cepat... Ada ice cream ,dimsum dan Pao..","['SQ', 'SA']",positif,
+72,Ci9DQUlRQUNvZENodHljRjlvT21KTFlWVmZhSEJFZEd0YWEyMUxhbVJVVkdaVk9YYxAB,"Pelayanan baik, rasa mienya konsisten",['SQ'],positif,Rasa mie di luar cakupan
+73,Ci9DQUlRQUNvZENodHljRjlvT2xaYVREWjFSakk0UVVod00xZ3diVmsyV1Zwd1UyYxAB,pelayanannya cepat syekaliee 😍 bisa buat nugas jugaa heheii 😀,['SQ'],positif,
+74,ChdDSUhNMG9nS0VJQ0FnSUMzcTZIUWlBRRAB,"mi gacoannya rasanya beda kalo waktu dine in sm take away.pas dimakan disana enakkk pangsitnya gurih asin pas,mi nya juga enakk ga terlalu keringgg tapi waktu pesen take away rasanya seperti gacoan pada umumnya ga sesuai ekspektasi waktu makan langsung disana😞😞😞",[],negatif,"Perbedaan rasa dine-in vs take away, di luar cakupan SQ/SA"
+75,ChZDSUhNMG9nS0VJQ0FnTUNZMUpDOEN3EAE,Sumpah2 bener2 kecewa qt ini beli gak minta tolong perbaiki pelayanannya pinjem gelas aja gak boleh kalo mang ada biaya kami bayr qt pinjem gelas buat es con anak q karna makan d tempat kececeran anak q masih umur 2th...tolong ya sediain gelas buat es con yang makan d tempat ya kalo yang makan ora dewasa kalo anak kesulitan kalo pun ada biaya bayr ..pinjem gelas gak boleh emangnya qt mau bawa pulang gelas nya sumpah KECEWA,['SQ'],negatif,Kebijakan tidak meminjamkan gelas
+76,Ci9DQUlRQUNvZENodHljRjlvT210ZkxUQlZWREJ5YTNSRVZrbGlNbFo1ZWpsWU9VRRAB,"pelayanan gercep, tidak lemot sama sekali",['SQ'],positif,
+77,Ci9DQUlRQUNvZENodHljRjlvT21wNE1IbFhjREEyZEVwYVdrZEJOVmMyYVVjNGJVRRAB,"Gacoan premium, tapi harganya tetep standar seperti biasa. Tempatnya luas, bisa buat nongkrong. Di lantai 2 enak bgt buat liat view malam",['SA'],positif,Harga di luar cakupan
+78,ChdDSUhNMG9nS0VJQ0FnTURJM0tuY2h3RRAB,Pelayanan tidak memuaskan sangat lama nunggu Sampek 45 menit,['SQ'],negatif,
+79,Ci9DQUlRQUNvZENodHljRjlvT2xGNE9FMUNNMU0zT1RKMFJrNDJkMDVLWVVSd1QwRRAB,"Pesen buat buka puasa via gojek udh nunggu 1 jam lebih eh di cancel, karena gak dpt driver. Cari drivernya kelamaan. harus nunggu dr awal. Bangsyattt",[],negatif,"Keluhan terkait driver ojol/gojek, bukan langsung ke layanan resto"
+80,ChZDSUhNMG9nS0VJQ0FnSUQzeWJxUFZnEAE,"Ini sistem take away gmn?gada tempat duduk buat nunggu wkwk,okelah akhirnya nunggu sambil berdiri tapi katanya dipanggil eh ga dipanggil2,akhirnya coba tanya ke masnya eh belum aja padahal udah antri lama bgt eh yg baru antri yg take away langsung dilayani,ga kebayang kalo ga tanya gmn apa saya ga plonga plongo nungguinnya next bisa diperbaiki lagi ya","['SQ', 'SA']",negatif,Tidak ada tempat duduk tunggu (SA); urutan pemanggilan tidak adil (SQ)
+81,Ci9DQUlRQUNvZENodHljRjlvT2toNFFtOWlMV0ZCVUdKb1YweElhRUZDTW1oS1dtYxAB,"Tempatnya bersih dan lumayan aesthetic, pencahayannya juga terang konsepnya berbeda dengan cabang gacoan yg lainnya 🙌🏻 cara ordernya self service yaa jadi lebih cepet gak nunggu lama 👍🏻 tempatnya juga luasss ✨","['SQ', 'SA']",positif,
+82,ChZDSUhNMG9nS0VJQ0FnSUMzNHBHNE5nEAE,"Pelayanan ramah dan cepet banget, makanan yg dihidangkan masih panas, bakalan balik lagi dan jadi gacoan favorit di malangg",['SQ'],positif,Kondisi makanan panas di luar cakupan
+83,Ci9DQUlRQUNvZENodHljRjlvT25GcGFTMXNPRzF4WnpGUGRYWlNTMFJ1VURkRFRrRRAB,"mantap, pelayanan ramahh dan cepat 👍🏻",['SQ'],positif,
+84,ChZDSUhNMG9nS0VJQ0FnTUNvbzdUVGRBEAE,Untuk pelayanan makan bawa pulang lama untuk yang lainnya oke semoga sistem bawa pulang segera di perbaiki,['SQ'],negatif,
+85,Ci9DQUlRQUNvZENodHljRjlvT2paM1VuTklVakpZYzFCV1kwUnNPVGhQTW1OUFYzYxAB,Tempatnya mewah beda dari outlet gacoan pada umumnya,['SA'],positif,
+86,ChdDSUhNMG9nS0VJQ0FnSUQzd3BIWG5nRRAB,"Makanannya enak banget tempatnya luas bersih nyaman adem, karyawannya baik, the best lah pokoknya, ada menu baru jugaa😍","['SQ', 'SA']",positif,Makanan & menu baru di luar cakupan
+87,ChZDSUhNMG9nS0VJQ0FnSUMzb3ZIR0F3EAE,"Paling recomend gacoan cab suhat , vibes nya kekinian banget ditambah ada varian menu baru jugak ♥️✨",['SA'],positif,Menu baru di luar cakupan
+88,ChdDSUhNMG9nS0VJQ0FnTUNnMXRPUTlBRRAB,Sangat bagus pembeli on lie dan offline dipisah sehingga rasa nyaman,['SQ'],positif,"Deskripsi umum ""rasa nyaman"", ditafsirkan sbg sistem pemisahan pesanan (SQ)"
+89,ChZDSUhNMG9nS0VJQ0FnSUQzNnZXZVRnEAE,"Cabang baru Mie Gacoan di Malang. Sangat rekom untuk jadi tempat makan bersama keluarga atau teman.
+
+Berada di tengah-tengah kota dekat dengan pusar area mahasiswa. Sehingga selalu ramai pengunjung.
+
+Alur pemesanan dan pengambilan pesanannya dengan sistem self services tertata cukup rapi dan cukup memudahkan pengunjung.
+
+Mungkin perlu ditambah jumlah meja dan kursi yang tersedia agar pengunjung tidak bingung mencari tempat sambil bawa nampan makanan.
+
+Menu makanannya rasanya enak, terdapat banyak level pedas. Skala 1-10. Jadi bisa mengcover banyak level pedas sesuai keinginan.
+
+Fasilitas:
+- Musholla di gedung terpisah yang oke
+- Toilet yang bersih dan nyaman
+- Area dua lantai yang cukup luas untuk banyak orang
+- Area parkir yang luas bisa menampung banyak motor menggunakan mesin karcis parkir otomatis","['SQ', 'SA']",positif,Rasa & level pedas menu di luar cakupan
+90,Ci9DQUlRQUNvZENodHljRjlvT2t0c01HRlBOalZsVmtJNVJVOUlla1J0Ynpab1VtYxAB,"tempat nya bersih nyaman, makanan dan snack nya enak",['SA'],positif,Makanan/snack di luar cakupan
+91,ChdDSUhNMG9nS0VJQ0FnSURQLVk3RW9RRRAB,Bau sapiteng y menyengat.tlg di perbaiki biar nafsu makan enak,['SA'],negatif,Bau tidak sedap terkait kebersihan/ambient tempat
+92,ChZDSUhNMG9nS0VLNjc3TGpLM19EZkJnEAE,"cabang gacoan terrueenakk, terlengkap, cuma ini yg ada ice cream n bapaaoo 🧏🏻‍♀️",[],positif,"Pujian rasa & kelengkapan menu, di luar cakupan SQ/SA"
+93,Ci9DQUlRQUNvZENodHljRjlvT25CRlprUlpUR0ZEZGtVMlNFRXdjSFY0WWpONWFYYxAB,"tempatnya enak luas dan pelayanannya memuaskan, ramah🫰🏻","['SQ', 'SA']",positif,
+94,ChdDSUhNMG9nS0VJQ0FnSUR2MHNlRy1nRRAB,"layanan cepat, tempatnya bagus dan menarik, harga terjangkau. stafnya ramah juga 🫶🫶😋😋 yukk main2 ke sini guys, cocok buat nongkrong atau ngedate ma ayangg","['SQ', 'SA']",positif,Harga di luar cakupan
+95,ChdDSUhNMG9nS0VJQ0FnSUMzcGQzRjhnRRAB,"Mohon lebih teliti lagi & benar2 dicek pesanannya.sering kurang,tdk sesuai nota pesanan",['SQ'],negatif,Ketidaksesuaian pesanan dgn nota (reliability)
+96,Ci9DQUlRQUNvZENodHljRjlvT2xaMVYwSkVOazVhUlhWNWNUSTVXbEY1Tkd0M1lWRRAB,pelayanan bagus bgtt gercep kemaren saya beli di gojek trus pesanannya ada kesalahan sayaa kritik langsung besoknya diganti + attitude masnya bagus bgttt,['SQ'],positif,
+97,Ci9DQUlRQUNvZENodHljRjlvT2xoWVdqZE5NMXBmU2t0MWJ5MXliMVpET1Y4M1duYxAB,"tempatnya bersih dan luas, pelayanannya ramah kebersihannya juga terjaga.","['SQ', 'SA']",positif,
+98,ChdDSUhNMG9nS0VJQ0FnSUMzOTl2VXlRRRAB,Tempatnya bagus dan ga antri,"['SQ', 'SA']",positif,
+99,ChdDSUhNMG9nS0VJQ0FnSURYMV9ISHdBRRAB,"suasana gacoan yang baru.. pelayanannya oke, makanan enak terus, harga selalu ramah di kantong!! bakal terus beli lagi di siniii.. udang keju nya mantappp pollll","['SQ', 'SA']",positif,"Makanan, harga, & menu di luar cakupan"
+100,ChZDSUhNMG9nS0VJQ0FnTUNZaUptREFnEAE,Pesanan tidak diulangi lagi. Untung pesanannya sesuai.,['SQ'],netral,Pernyataan ambigu terkait prosedur konfirmasi pesanan
+101,ChZDSUhNMG9nS0VJQ0FnSUQzOGZDSVFnEAE,"Coba untuk attitude karyawannya di tingkatkan lagi ya,ditanya ini antrinya dmna ga jawab malah nunjuk tangan doang. Bagian kasir juga, pembayaran tunai hrus uang pas katanya gada kembalian. Gimana kaya gtu? Sekelas resto besar tdk prepare uang kecil. Saya juga lg makan, mas2 nya udh nawarin mejanya mau dibersihkan apa ga.. ya nnti dlu org lagi makan kok digitukan. Lgsung aja saya tinggal pergi wlaupun saya blm slesai makan.
+Tolong ya sudah bnyak Komentar tidak puas dgn pelayanan anda, harus di perbaiki !","['SQ', 'SA']",positif,Harga & rasa di luar cakupan
+102,ChZDSUhNMG9nS0VJQ0FnSUNfNHVhNURnEAE,"Prtama kali ke gacoan, langsung ke cabang suhat. Msh sepi waktu kesitu sih, pagi soalnya jam stgh9nan. Bersih, pegawainya ramah, harga oke rasa juga oke bgtt, self service suka bgtt, jd bisa lbh tertib dan tanggung jawab sama pesenannya sendiri, area makan juga luas di lantai 2. Krn waktu itu msh pagi bgt jadi nunggu pesenan makan dan minum sekalian sambil berdiri, gaada 10mnt udh bisa dibawa 😍",['SQ'],negatif,Rasa pedas & tekstur gorengan di luar cakupan
+103,ChZDSUhNMG9nS0VJQ0FnTURRX0tqN0tnEAE,gacoan suhat sekarang ga pedes lagi padahal beli lvl 4 dan pertama kali buka kesini masih ada sensasi pedesnya. lagi pengennya makan pedes2 udah ekspek pedes tapi dikasih ga pedes dan dimsum udang rambutannya gorengnya ga kering sama sekali masih lembek jdi ga enak. kecewa banget si,['SQ'],negatif,Level pedas tidak sesuai pesanan (reliability); tekstur gorengan di luar cakupan
+104,ChdDSUhNMG9nS0VJQ0FnSUNQN1B5NTN3RRAB,"tempat baguss tapi pelayanannya ga bgtt
+pegawainya juga kurang ramahh","['SQ', 'SA']",negatif,
+105,ChZDSUhNMG9nS0VJQ0FnTURvbklTeExREAE,"barusan beli lewat shoppe 3 mie hompimpa,1 mie gacoan, tp yg dateng 4 mie hompimpa dan gada mie gacoannya, udah kompline katanya mau diganti dan dianter,tp saya tunggu lama gak dateng², kecewa banget pelayanannya",['SQ'],negatif,
+106,ChdDSUhNMG9nS0VJQ0FnTUNBaThpajd3RRAB,"outlet gacoan dg konsep yng beda. sedikit antri. makanan jadinya cepet, ga nunggu lama langsung di bawa sendiri. parkir di dalam portal","['SQ', 'SA']",positif,
+107,Ci9DQUlRQUNvZENodHljRjlvT2xWRldtbEZhbXh4Ym1SWlVISnZhUzFQU1hKaFQyYxAB,"Tempatnya nyaman, fasilitas bagus, dan ramah","['SQ', 'SA']",positif,
+108,ChZDSUhNMG9nS0VJQ0FnSUMzckx6ekp3EAE,pedesnya ga konsisten. hari ini dan besok rasanya beda.,[],negatif,"Konsistensi rasa/level pedas harian, di luar cakupan SQ/SA (bukan terkait pesanan spesifik)"
+109,ChZDSUhNMG9nS0VJQ0FnTUNZcXRHN0VREAE,selalu repeat buat ke sinii. sistemnya self service tp kdg ada staff yg helpfull buat ambil orderan. excellent service🫶,['SQ'],positif,
+110,ChdDSUhNMG9nS0VJQ0FnTURnNG8ydjhBRRAB,"Beuhh antri dri bayar sampe ambil makanan 1 jam an dan posisi g telalu rame
+Pelayan e g ramah bluasssss
+Minta garpu suru ambil dibwah
+Gacoan ini susana oke
+Sisteme g okee
+Gacoan lain aman ajahh","['SQ', 'SA']",negatif,
+111,ChZDSUhNMG9nS0VJQ0FnSURYZzlYTkR3EAE,"Sistemnya baru tpi bukannya ada perbaikan malah semakin buruk apalagi sistem online food,disini lebih diutamakan yg Dine in,nunggu pesanan hampir 1 jam gilaa",['SQ'],negatif,
+112,Ci9DQUlRQUNvZENodHljRjlvT25WbU5rbGpRbGxzWVdGSVIxaDJVekJYTW5GT1VWRRAB,"Suasana makin enak,music nya makin upgrade,,makanan still okeyy🙏😘",['SA'],positif,Makanan di luar cakupan
+113,Ci9DQUlRQUNvZENodHljRjlvT21OYVUxZGhaVGczYTJGQ2FVSXlTVlE1VkRSVFdrRRAB,"Gacoan terbersih yang pernah saya kunjungi, pelayanan super sat set, pegawai ramah, semoga di pandaan segera ada cabang gacoan yang seperti ini hehe biar gak jauh"" ke malang. Pokoknya besttt bangett","['SQ', 'SA']",positif,
+114,Ci9DQUlRQUNvZENodHljRjlvT2w5bVZGOUJXWFJWVlVrMVEyWndiMGczWDBWbVFXYxAB,"Untuk harga makanan termasuk murah, tapi sekarang untuk ukuran ayam agak sedikit mengecil ya?",[],negatif,"Keluhan harga & porsi produk, di luar cakupan SQ/SA"
+115,Ci9DQUlRQUNvZENodHljRjlvT210T1RHMDJUVW95Y21VM1JuQndiRGh0U1U1d1kyYxAB,"gacoan asik, minus aga panas",['SA'],negatif,
+116,Ci9DQUlRQUNvZENodHljRjlvT2tJM1gwZDRjSGhTTURWQ1ZsbDVaM1ZXWkVaVmNXYxAB,"Pelayanan bagus
+Ibumu pasti bangga",['SQ'],positif,Kalimat kedua bersifat umum/tidak relevan
+117,Ci9DQUlRQUNvZENodHljRjlvT2prdFNIYzRXbGR4ZWpCRE1XOVVTVEUzTW05dFJtYxAB,Tempatnya nyaman & pelayanan cepat,"['SQ', 'SA']",positif,
+118,ChdDSUhNMG9nS0VPakVyTG1yb0wtVDJRRRAB,seruuu self service dapet experience baruu 🤗,['SQ'],positif,
+119,Ci9DQUlRQUNvZENodHljRjlvT2s4eGNUaHdUR3BsVmt0UE1uWjJjR1o1UVUweGJWRRAB,rasanya selalu enak dan selalu langganan,[],positif,"Soal rasa makanan & loyalitas pelanggan, di luar cakupan SQ/SA"
+120,Ci9DQUlRQUNvZENodHljRjlvT2xKUVVsbFhhVkJhZWxGUWVFdE5NR2hWY2xGeloyYxAB,"Mie Gacoan Suhat berbeda dengan Mie Gacoan yang lainnya. Pelayanannya cepat, tempatnya nyaman. Dan kata para JOL, di Mie Gacoan Suhat ini, OJOL yang dapat pesanan di sini, tidak ditarik uang parkir (Free)","['SQ', 'SA']",positif,
+121,Ci9DQUlRQUNvZENodHljRjlvT2xacmJWZFBlWFk0T0Rkb04waFpWMk5MTjJ4eU5XYxAB,"Pengalaman baru nyoba di suhat. Langsung culture shock beda bgtt sby punya. Ga perlu nunggu lama pesen langsung geser buat ambil makanan, tempat dapurnya bersih lebih tertata rapi gitu, bahkan ada sofa dan charging station nya keren sih..","['SQ', 'SA']",positif,
+122,ChdDSUhNMG9nS0VNU0hsY1Q5OTdUVW5nRRAB,"pelayanan cepat , masakan juga pas dilidah.",['SQ'],positif,Rasa masakan di luar cakupan
+123,ChZDSUhNMG9nS0VJQ0FnSUNQN016d053EAE,Pelayanan nya kurang pegawainya tidak ramah,['SQ'],negatif,
+124,ChZDSUhNMG9nS0VOM2V3TWpOLU51RUlnEAE,"Sat set banget karena self service, masaknya ga lama jadi setelah bayar langsung ambil makanan. Dan makanannya udh siap tinggal angkut. Kamar mandi bersih, crewnya juga satset, aku betah disini lama2. Ada charging stationnya juga. Sip pokonya mah","['SQ', 'SA']",positif,
+125,Ci9DQUlRQUNvZENodHljRjlvT25CYVZuWm1OQzFWUTJOVlJGSXhkMFE1VFU5ZmNXYxAB,"cuek banget dah pelayan take away, gue juga beli kali, didatengin didiemin, ditanyain ngga jawab, aneh",['SQ'],negatif,
+126,ChdDSUhNMG9nS0VJQ0FnSUMzbkpQS3ZnRRAB,"wehhh yang bener aja masa nunggu food jadi 1 jam lebih taeeeek, asuuuu",['SQ'],negatif,
+127,Ci9DQUlRQUNvZENodHljRjlvT21kdVNuTjRPSGR5ZHpONlNXdFJjRkYyYUhVek9HYxAB,"Tempatnya bagus tengah kota,mungki n untuk yg bersih""meja bisa lebih gercep","['SQ', 'SA']",positif,
+128,ChZDSUhNMG9nS0VJQ0FnTUNvNE5tTEtBEAE,"Dari semua gacoan,ntah kenapa rasa disini lebih enak dan cocok di lidahku
+Fast servise sih yg paling the best",['SQ'],positif,Rasa di luar cakupan
+129,ChZDSUhNMG9nS0VLTFhzLWFhbWFtX2ZnEAE,Pingin balik lg ke sini ......👍👍👍🥰🥰🥰,[],positif,Ekspresi umum tanpa menyebut elemen SQ/SA spesifik
+130,ChdDSUhNMG9nS0VJQ0FnSURmNi02M3NBRRAB,"SUKA BANGET DGN GACOAN❤️karena di KALBAR blm adaa (coming soon katanya) , tapi baru pertama kali makan lvl 3 dsni baliknya mules bgttttt pdhl gk pernah""nya mules setelah makan gacoan, udang rambutan dan udang kejunya jg kopong tengahnya pdhl sering makan di cabang lain selalu padattt isinyaaa🤷🏻‍♀️and Idk why disini gituuu🙏🏻",[],negatif,"Keluhan kondisi fisik (mules) & isi produk kosong, di luar cakupan SQ/SA"
+131,Ci9DQUlRQUNvZENodHljRjlvT2poSGMydzBVV2xpTkdoTFYzTnRNbk5SZDFwR1ptYxAB,Ada bahan asing rambut di pangsit goreng nya,[],negatif,"Benda asing (rambut) dalam makanan (keamanan pangan), di luar cakupan SQ/SA"
+132,ChdDSUhNMG9nS0VJQ0FnSUMzNG8tNXFBRRAB,Pelayanan nya mantapp tempatnya oke bgtt!!!,"['SQ', 'SA']",positif,
+133,ChdDSUhNMG9nS0VJQ0FnTURBNXAzTzF3RRAB,"order gacoan di go food dengan pesanan mie gacoan,udang keju sama es gobak sodor tapi pas udah di anter pesanan nya kurang lengkap,kecewa sih,udah sering beli tapi malah kayak gini",['SQ'],negatif,Pesanan tidak lengkap (reliability)
+134,ChdDSUhNMG9nS0VJQ0FnTUNJdmVLR3h3RRAB,Saya datang makanan SDH siap,[],netral,Pernyataan deskriptif tanpa muatan sentimen & elemen SQ/SA spesifik
+135,Ci9DQUlRQUNvZENodHljRjlvT21WbE5rNVNhVEJuZDNnNWREUlRVVjg1UkZGeFoyYxAB,"Pelayanannya cepat, tempatnya enak nyaman luas, karyawannya sopan sopan top banget","['SQ', 'SA']",positif,
+136,ChdDSUhNMG9nS0VJQ0FnSUQzc09TVnF3RRAB,"tempatnya enak, nyaman, pelayanannya cepat","['SQ', 'SA']",positif,
+137,ChdDSUhNMG9nS0VJQ0FnSUQzMEwtOWx3RRAB,"pelayanannya sangat ramah,antrinya tidak selama gacoan lain tempatnya luas+ber ac makanannya sangat enakkk","['SQ', 'SA']",positif,Makanan di luar cakupan
+138,Ci9DQUlRQUNvZENodHljRjlvT25reVF6ZE1TVlpoU21GMFpHSXRTSGhJVTFOMlpHYxAB,"Pelayanan cepat, bersih, ramah tamahh",['SQ'],positif,"""Bersih"" ditafsirkan merujuk pelayanan; konteks kurang jelas"
+139,Ci9DQUlRQUNvZENodHljRjlvT2pWaVRYcGtVbGRWUWs5WFVqZG5RMkpTY1dsdVNVRRAB,kalau malam kadang minyak mie nya kebanyakan,[],negatif,"Keluhan porsi minyak pada mie, di luar cakupan SQ/SA"
+140,ChdDSUhNMG9nS0VJQ0FnTURna1llWnpRRRAB,"Layanan bagus, menu yang sangat amat beragam",['SQ'],positif,Variasi menu di luar cakupan
+141,Ci9DQUlRQUNvZENodHljRjlvT25KNllUaHhWakUwWDFGcUxYUm5ZbVpyTlZaclNrRRAB,"Mie nya enak dan murah, gak heran selalu rame.",[],positif,"Rasa, harga, & popularitas, di luar cakupan SQ/SA"
+142,ChZDSUhNMG9nS0VJQ0FnTUNndVo3R2RnEAE,"Ini mantap poll buat family time dan nugas sambil makan.
+Tempatnya nyaman poll
+Pelayanan maksimal polll.
+G ruwet koyok liyane pokoke.","['SQ', 'SA']",positif,
+143,Ci9DQUlRQUNvZENodHljRjlvT25kTk5IRk1jbGRZYTNKWFFqQnBVR05yWjA1bmNrRRAB,"Rasanya paling enakkk , tempatnyaa juga   nyamannn",['SA'],positif,Rasa di luar cakupan
+144,ChdDSUhNMG9nS0VJQ0FnSURYOGZqZ3hBRRAB,porsi mie nya terlalu sedikit dibanding outlet gacoan lainnya,[],negatif,"Keluhan porsi makanan, di luar cakupan SQ/SA"
+145,Ci9DQUlRQUNvZENodHljRjlvT2kxa1J6SnBUa1l6UVRJeGEwSmhZa2N5VVRWSVZrRRAB,"ngasih cabenya sesuai mood yang masak, level 1 tapi cabenya full dibawah mie, mienya rasa cabe",['SQ'],negatif,Jumlah cabai/level pedas tidak sesuai pesanan (reliability)
+146,Ci9DQUlRQUNvZENodHljRjlvT2pFeVkyOXhTbXh5VDI5RVNHOUJTbXh0Ym5CUmEwRRAB,Nyaman poll aku bawa anak juga ngga repot karna mba²nya langsung nawarin Babychair,"['SQ', 'SA']",positif,
+147,Ci9DQUlRQUNvZENodHljRjlvT2tWWmFYcFZVRE5HVEZaaFVqVTNkRFpqTVY5eFdWRRAB,"beli mie gacoan take away 2 porsi level 1 semua,
+tapi rasanya malah kaya level 2 sama 3 ya?",['SQ'],negatif,Level pedas tidak sesuai pesanan (reliability)
+148,Ci9DQUlRQUNvZENodHljRjlvT25JMGFXNHlWVWhMYzJKbllubEZZbEJaWW0xcFJFRRAB,"kasir budek, pesen apa jadinya apa judes jutek, salah pesanan gaada tanggung jawabnya",['SQ'],negatif,
+149,ChdDSUhNMG9nS0VJQ0FnTUNBNjZpRDZ3RRAB,"Kurang suka sama mas"" yg beres""in piring, kemarin malam saya dan suami makan disana, suami saya sudah selesai makan mienya dan saya belum selesai. Tiba"" pelayannya beresin piring suami sedangkan saya masih makan, kaget sedikit keganggu juga, krn anak saya mau makan mie, aku pesen lagi untuk anakku, tp jaket tas masih di tempat duduk sedangkan suami jagain anak yg lari"". Eh tiba"" minuman suami yg belum habis di beresin juga dong. Jadi kesannya harus cepet ninggalin tempat padahal masih pesan lagi buat anak. Kaget sih soalnya di gacoan lain gak gtu",['SQ'],negatif,
+150,Ci9DQUlRQUNvZENodHljRjlvT2xKWWQwNVpXRFJmVlZJNE5tcHpSVGg0ZUZoQ1gyYxAB,Tempatnya nyaman dan pelayanannya cepat. Harganya terjangkau untuk kantong mahasiswa. Cocok buat nongkrong bareng teman atau keluarga. Pasti bakal balik lagi ke sini!,"['SQ', 'SA']",positif,Harga di luar cakupan
+151,ChdDSUhNMG9nS0VOQ0wxcVN3OTlMUnlRRRAB,Tempatnya bersih dan nyaman...TOP LAH,['SA'],positif,
+152,Ci9DQUlRQUNvZENodHljRjlvT2tKQ2JDMVJlRTQzZGtaVFJuTTJZWEl4YWtSYVkxRRAB,"+ tempatnya bersih, nyaman, luas, estetik
+** Model pelayanan ambil pesanannya beda dari gacoan yg lain. Setelah dari kasir geser ke tempat pengambilan makanan dan minuman (self service)","['SQ', 'SA']",positif,Deskripsi model pelayanan bersifat netral-informatif
+153,Ci9DQUlRQUNvZENodHljRjlvT2tzeE1tNWhaR2R2Y2tsbVkyOVpOVkJSYjBNMFZFRRAB,Udang keju saya diberesin pas ditinggal ambil es,['SQ'],negatif,Makanan dibereskan staf saat pelanggan belum selesai
+154,Ci9DQUlRQUNvZENodHljRjlvT2xGbUxVWllVbkJpVEcxa1NIbFZSemxQYjJOV1lVRRAB,Sudah tidak se lama dulu untuk pelayanannya,['SQ'],positif,"Interpretasi ""tidak selama dulu"" sbg peningkatan kecepatan layanan"
+155,ChdDSUhNMG9nS0VPalloZlhmcHJPbXJ3RRAB,"selalu enak makanannya, mba mas e juga ramah puoll bintang 5😁",['SQ'],positif,Makanan di luar cakupan
+156,ChdDSUhNMG9nS0VJQ0FnTUN3aGF2aTh3RRAB,"Pernah makan disini pesan gacoan lvl 4 aman aja.
+Tapi baru kmrn jam 22.30 tgl 19 maret saya dan pacar saya sama-sama diare. Pdhl pacar saya pesen hompimpa lvl 1 yg ga pedes. Saya tetep gacoan lvl 4.",[],negatif,"Keluhan kesehatan (diare) terkait keamanan makanan, di luar cakupan SQ/SA"
+157,Ci9DQUlRQUNvZENodHljRjlvT25NdFJrRjZaVnB6Y0ZwM2JHcFNOREZLVVV4dWJGRRAB,"resto nya lebih bagus dr yang lain,pelayanan oke banget","['SQ', 'SA']",positif,
+158,ChZDSUhNMG9nS0VJQ0FnSURQdHZQcE13EAE,"Selama ada portal  parkiran d gacuan jln Sukarno Hatta...
+Jl Sukarno Hatta macet total ..lama2 bisa terjadi laka juga mohon d pantau",['SA'],negatif,Keluhan sistem parkir menyebabkan kemacetan (fasilitas eksterior)
+159,ChdDSUhNMG9nS0VJQ0FnTUN3MHJMdGtRRRAB,"Kok ga sesuai antrian sih masaknya saya udah nunggu 15 menit lebih, sampai keduluan 3 antrian masa ga di masakin sampek udah nanyain baru di bikin setelah di tegur 2x bikin orang ga nafsu makan aja bete bgt",['SQ'],negatif,
+160,Ci9DQUlRQUNvZENodHljRjlvT2tGdlVtaGlMV3B3V2pkbk5VcE1RamQwYmxSME5VRRAB,"salut sama mas mas customer service nya, dari tadi kayak keliatan bingung sendiri gara gara pesanan siomay saya gak kunjung datang ditambah lagi banyak customer yang nyamperin dia tapi dia ga panik, mana penyampaiannya sopan dan kita dikasih pangsit gratis pula😋",['SQ'],positif,
+161,Ci9DQUlRQUNvZENodHljRjlvT2pnelMzbG1UMGgxUjI1NU1EWXdTM1pUVkcxYVpFRRAB,"Di dalam gelap karena pakai kaca dg peredam panas tetapi tdk semua lampu nyala, saya datang pagi btw. Sedikit panas dan engap juga karena pendingin ruangan tdk berasa.",['SA'],negatif,Pencahayaan & suhu ruangan
+162,Ci9DQUlRQUNvZENodHljRjlvT25Ga1kzUXRlVVJXZGpONU0yRlZlRmhtWjBwUU9IYxAB,Nyaman service nya juga bagus,"['SQ', 'SA']",positif,
+163,ChdDSUhNMG9nS0VJQ0FnTURJbDgyX3lnRRAB,"jujur masih mending sistem gacoan biasa sih lebih gampang, dsni ribet bgt apalgi kalo take away jg hrs ikt ngantri ambil sendiri, pdhl lbh enak klo yg take away dan makan ditempat sistemny dipisah dngan org yg mesan di take away pake sistem panggil nama, trs klo ngantri jg suka lama bgt krn org org kdg ada yg beli banyak bgt jdi mrk ribet dan kita nungguin mrk ambil pesananny lama bgt kek ribet bgt dh, cmn untuk tempat makanny ok sih","['SQ', 'SA']",negatif,Sistem antrian/take away dinilai rumit; tempat makan dinilai oke (SA)
+164,Ci9DQUlRQUNvZENodHljRjlvT2tsSmNXd3hlRk41U2psUWMzaHRiRlpCYlRseFNtYxAB,"Good food, service cepat dan ramah",['SQ'],positif,Rasa makanan di luar cakupan
+165,Ci9DQUlRQUNvZENodHljRjlvT20wM2FtVTRNMU52Y0dKaE9HRnJaUzFPWkZKYU0zYxAB,untukk sejauh ini masih aman yaaa di gacoan suhatt semoga tetep konsisten teruss kak,[],netral,Pernyataan umum tanpa elemen SQ/SA spesifik
+166,Ci9DQUlRQUNvZENodHljRjlvT2xnMFlUTm5SMGRmZW5nNVFub3RUMUZtYUhKQ2JsRRAB,"Tempat luas
+Banyak pilihan makanannya
+Bisa ajak familytime",['SA'],positif,Variasi menu di luar cakupan
+167,Ci9DQUlRQUNvZENodHljRjlvT2xZdFRtMTJXVWc0TTFWNFNUUlBabXhzV1c5dFZXYxAB,"Tukang parkir yg cewek attitudenya jelek tdk sopan
+Tolong menejemen ganti saja orang nya,,, marah marah trus,,, tdk ikhlas melayani pdhl bayar,,,,",['SQ'],negatif,"Sikap petugas parkir (perilaku staf, bukan fasilitas)"
+168,Ci9DQUlRQUNvZENodHljRjlvT2xCdlgxbzRMV2gzZFROWU1VNUVWeko1YW1GUFVVRRAB,Enak. Dingin. Kalo gacoan mah gak usah ditanya lagi. Udah pada tau rasanya. Tapi emang Suhat paling cepet pelayanannya,['SQ'],positif,Rasa di luar cakupan
+169,Ci9DQUlRQUNvZENodHljRjlvT2tsMFlsTnhSMlpmTVhkUGNrcDRUVXhNUkc1ZmFsRRAB,"suka sih di sini daripada cabang lain, kipasnya banyak dn ada tisu. mienya ya masih sama kayak biasanya enak bgt dan ruangan nyaman.",['SA'],positif,Rasa mie di luar cakupan
+170,Ci9DQUlRQUNvZENodHljRjlvT25CRVNHSTJiVlZOVG01V05tcHhlbkpNUlhONGVWRRAB,tempt makannya nyaman pelayanannya baik,"['SQ', 'SA']",positif,
+171,Ci9DQUlRQUNvZENodHljRjlvT2tsMFRWQnlMVEkwVkRJMFVEUnVZME5vY21SR04wRRAB,"tempatnya super duper nyamaann, makannya enak cepet, recommendeddd! 🌟🌟","['SQ', 'SA']",positif,Rasa makanan di luar cakupan
+172,ChdDSUhNMG9nS0VJQ0FnTURveUtPSi1RRRAB,"Plg dr desa, anak2 pingin mampir kesini, ternyata tempatnya siipp beda dgn teman2ny",['SA'],positif,
+173,ChdDSUhNMG9nS0VJQ0FnSUMzck9fSTd3RRAB,Resto junk food ini nunggunya lama.,['SQ'],negatif,
+174,Ci9DQUlRQUNvZENodHljRjlvT2tsSWFsWTNUa3MyVGxkcVlWVlhSMjFMUzJWSFIwRRAB,"nyaman, enak, luas. mantab poll",['SA'],positif,Rasa di luar cakupan
+175,ChRDSUhNMG9nS0VJQ0FnSUQza01rMhAB,"makanan enak, suasana dan pelayanan unik daripada gacoan lainnya","['SQ', 'SA']",positif,Rasa makanan di luar cakupan
+176,Ci9DQUlRQUNvZENodHljRjlvT2xSTVFWbEllRkpqY205UWJqY3hVVzB0WVdreFVGRRAB,"Beli Dine in,trus mau take away 1 ribet amat
+Sampe nunggu makanan lain abis belum selese2
+Yg satu bilang suru antri bayar yg satu bilang gausa bayar suru nunggu,udh ditunggu lama katanya skrg suru bayar
+Gajadi take away Dine in aja eh lama bgt jadinya
+Kondisi juga ga begitu rame
+Karyawan nya acuh banget
+
+Pdhl yg makan anak kecil kalo ga habis kan sayang bgt dibuang",['SQ'],negatif,
+177,Ci9DQUlRQUNvZENodHljRjlvT2xScVJVczRaSGhFY0dGM05HMWlWMnRITFVKcVVtYxAB,gacoan skrg bener2 enak bumbunya semuanya mantep. mbak2 nya juga baik banget td aku gasengaja numpahin thai tea ke mie trs diganti. makasi yaa mba semoga sehat berkah n sukses,['SQ'],positif,Rasa bumbu di luar cakupan
+178,Ci9DQUlRQUNvZENodHljRjlvT21ocFFXaDZTMWcwWVV4S05ETTBYMlZqVFZWd1lXYxAB,"Sering makan di Mie Gacoan karena harganya affordable dan pilihan level pedasnya banyak. Favoritku mie pedasnya, bumbunya gurih dan makin enak kalau levelnya dinaikkin. Dim sum dan menu lainnya juga lumayan buat sharing. Biasanya kalau lagi pengen makan cepat, murah, dan pedas-pedas, Mie Gacoan selalu jadi pilihan.",[],positif,"Membahas rasa, harga, variasi menu, di luar cakupan SQ/SA"
+179,ChdDSUhNMG9nS0VJQ0FnSUNmcExpbjNRRRAB,tempatnya nyaman dan pelayanan ramah,"['SQ', 'SA']",positif,
+180,Ci9DQUlRQUNvZENodHljRjlvT21VemRFUnRiRUozUWpGR1ZXVk1OVTR3U3pNeFJsRRAB,Pesen level dua tapi kayak bukan level 2😭😭,['SQ'],negatif,Level pedas tidak sesuai pesanan (reliability)
+181,Ci9DQUlRQUNvZENodHljRjlvT25GQlNuZHdaVXBwZFZoR1VVVTJWRXgxV1VGMFEzYxAB,"mie nya enak,pegawainya ramah,tempatnya nyaman bangett","['SQ', 'SA']",positif,Rasa mie di luar cakupan
+182,ChdDSUhNMG9nS0VJQ0FnSUQzZ3NHQnFnRRAB,"Tolong buat mas cleaning servicenya bisa lebih ramah, nggak main nyalahin orang gitu aja. Dan kalo emang 2 lantai, tiap lantai seenggaknya ada petugas masing masing ya. Terima kasih",['SQ'],negatif,
+183,ChZDSUhNMG9nS0VJQ0FnSUNfbDRHZUFREAE,agak kecewaaa ak.order gacoan di suhattt ada rambut didalam mie ku😭😭😭,[],negatif,"Benda asing (rambut) dalam makanan (keamanan pangan), di luar cakupan SQ/SA"
+184,Ci9DQUlRQUNvZENodHljRjlvT25aSE5rNTJPSGRwUTFaTk5FOHpOVFZaVGtGc1puYxAB,"rasanya enak, tempatnya bersih pelayanan nya cepat dan ramah","['SQ', 'SA']",positif,Rasa di luar cakupan
+185,Ci9DQUlRQUNvZENodHljRjlvT2s5VE4yUnNSRGRvU21VMFQzRkZka2hCTUZSTE1HYxAB,"Tempatnya beda dari mie gacoan yang lain, disini self service dengan semua menu tersedia di meja.. tinggal kita ambil sesuai yang kita beli","['SQ', 'SA']",positif,
+186,Ci9DQUlRQUNvZENodHljRjlvT2xWdExTMHlhVFEyVDFCWlJrSlJZbVZ5U2tSNmRFRRAB,Gelas yg disajikan bocor.tolong di cek sebelum disajikan kak,['SQ'],negatif,Gelas bocor tidak dicek sebelum disajikan; bisa juga dipertimbangkan sbg SA (kondisi fisik peralatan)
+187,Ci9DQUlRQUNvZENodHljRjlvT25BeU9UZFJNemN4YTBacVVHaFBhRlpwTmw5MU5YYxAB,hadeh lama bgt ngelayanin nya pdhl pesen jam set 3 pagi yg pasti itu lagi sepi gasi?? tapi nunggu gofood sampe 1 jam masi dimasak🥱👎🏻,['SQ'],negatif,
+188,Ci9DQUlRQUNvZENodHljRjlvT2pWSk5HeEJOVlpRUkdNellYSm9ZbWhQVlRRMmIwRRAB,"Tempatnya nyaman, cocok bersama keluarga maupun teman.Pelayanan nya juga sangat baik dan ramah","['SQ', 'SA']",positif,
+189,Ci9DQUlRQUNvZENodHljRjlvT25Od2IzTTRkbEp4Y0ZGVVRsWXpTSFZFV214Vk1FRRAB,"Tempatnya nyaman, pelayanannya ramah & cepat","['SQ', 'SA']",positif,
+190,ChZDSUhNMG9nS0VJQ0FnTURJc0p2NVZnEAE,PARKIR OJOL MASA SEKARANG HARUS BAYAR WKWK,['SA'],negatif,Kebijakan biaya parkir (fasilitas eksterior)
+191,Ci9DQUlRQUNvZENodHljRjlvT21sVmVFeHFaM0kyYUUxTE5YTnhka2xwYTNacWNtYxAB,tempatnya bagus nyaman dan tidak gerah. untuk mie nya kalau bisa rasanya yang konsisten yaa👍🏻,['SA'],positif,"Saran konsistensi rasa mie, di luar cakupan SQ/SA"
+192,Ci9DQUlRQUNvZENodHljRjlvT2pkNGRIWTJNbEppTmpsMFRGQnFhWG81ZEU5aU0wRRAB,"Tempatnya luas dan nyaman, cocok untuk makan bareng keluarga maupun teman. Pelayanannya juga cepat meski selalu ramai. Recommended banget","['SQ', 'SA']",positif,
+193,Ci9DQUlRQUNvZENodHljRjlvT2twaWNsaFdhMUptUzFOYWJHNXlZVEZXUWpsb1JFRRAB,"mantapp sekaliiii, gacoannya rnak pedeasnya nampol",[],positif,"Pujian rasa & level pedas, di luar cakupan SQ/SA"
+194,ChZDSUhNMG9nS0VJQ0FnSURmZzhhbkV3EAE,"Dateng malem, meja penuh, ada yang kosong tpi g di clean up, bingung mau duduk dimana, server gada yang peka / ada niatan buat bantu, di atas di tutup pdhal masih ada orang yng belum kebagian tempat duduk","['SQ', 'SA']",negatif,
+195,Ci9DQUlRQUNvZENodHljRjlvT2twa1F6UnJXbWR5WVhVMVREVnhiRTFXV0dKZmNrRRAB,untuk pelayanan nya cpet banget dan tempatnya juga luas,"['SQ', 'SA']",positif,
+196,ChZDSUhNMG9nS0VJQ0FnTUNZMHFId2VREAE,udah nunggu ke kasir nya berdiri .. sampek kasir disrobot pegawai dikichi .. ga ada tuh permintaan maaf dr si kasir .. dan berdiri ckup lama di kasir .. kalau maintenance harus nya juga minimal minta maaf lah .. kayak gak butuh customer aja .. di gacoan tlogomas gak gtu gtu amat jg meskipun amat sangat ramai .. gak lagi kesni deh .. modern sih tp pelayanan tidak lebih baik dr gacoan yang lain ..,"['SQ', 'SA']",negatif,"""Modern"" (SA) disebut positif namun keseluruhan dominan keluhan pelayanan"
+197,ChZDSUhNMG9nS0VPeWV3YVhPdjllZGRnEAE,"19.53
+Selasa, 03 Juni 2025",[],netral,"Hanya berisi tanggal/waktu, tanpa konten ulasan relevan"
+198,ChZDSUhNMG9nS0VJQ0FnSUQzMmNEb0N3EAE,"1. Antrian seperti gacoan pada umumnya, namun selama antri kita disodorkan barcode menu sehingga lebih efisien.
+2. Pengambilan menu on point, tanpa menggunakan alarm seperti di gacoan lainnya. Masing-masing item menu diletakkan di meja saji sesuai gambar
+3. Tempat dan fasilitas sangat instagramable, minusnya kursi dan meja masih jauh dari cukup. Sebenarnya kalau sistem kursi disesuaikan dengan tipe pelanggan yang datang, maka hal tsb bisa diatasi (contoh: pelanggan mayoritas datang berdua sedangkan beberapa datang berkelompok. Disini seharusnya dicermati, karena fitur meja kursi untuk pelanggan yang hanya berdua TIDAK ADA sehingga pelanggan yang datang berkelompok tidak mendapatkan tempat duduk)","['SQ', 'SA']",netral,Ulasan analitis dgn poin positif (efisiensi antrian) & poin negatif (kursi/meja kurang)
+199,ChdDSUhNMG9nS0VJQ0FnSUR2ek9HbDJ3RRAB,Pelayanannya cepat dan pegawai sangat responsif,['SQ'],positif,
+200,Ci9DQUlRQUNvZENodHljRjlvT2kxc05FRkJUVkUyWTJ3elpqSkNla05ZTUZwU1lrRRAB,tempat yg selalu di tuju 👍,['SA'],positif,"Pernyataan umum, tidak spesifik"
+201,Ci9DQUlRQUNvZENodHljRjlvT21Od09FSktNV1pTY0RWM1pFbEJUVzlqWVdReU1sRRAB,"pertama kali kesini pelayanannya kurang memuaskan staff yg berinisial S*** Kh****** saat cleaning area semua dibanting"" termasuk kursi juga di dorong"" sehingga kami sebagai customer merasa tidak nyaman 🙏🏻🙏🏻🙏🏻",['SQ'],negatif,
+202,ChZDSUhNMG9nS0VKWG1rSlMxN0x2Y1RREAE,"harga mahasiswa, ruangan luwassss, pelayanan cepat walau antrean panjang, karena mie sudah diproses/disiapkan walau belum diorder. mantap pokoknya....","['SQ', 'SA']",positif,Harga di luar cakupan
+203,ChdDSUhNMG9nS0VNQ0wtSVNWdVlDMjV3RRAB,"Enak, konsep tempatnya beda dengan gacoan lain, bersih.",['SA'],positif,Rasa di luar cakupan
+204,ChdDSUhNMG9nS0VJQ0FnSUNQM2EzTGt3RRAB,"Penjaga pintu portal cewek sombong sekali. Pecat saja. Ada keluhan bukannya dibantu malah memarahi pelanggan. Pekerja cewek penjaga itu tidak sopan sama sekali. Minim attitude. Keluarkan pecat pelayanannya buruk.
+Gacoan juga buruk masalah parkirinya. Gacoan bukan bisnis mie melainkan bisnis parkir.","['SQ', 'SA']",negatif,
+205,ChZDSUhNMG9nS0VNZjZ4SXlPZ1BidmJREAE,"Top markotop
+Tempat oke , sistem pemesanan oke
+Semoga rame terus","['SQ', 'SA']",positif,
+206,ChdDSUhNMG9nS0VJQ0FnSUR2ZzhUOGdBRRAB,Pelayanan yang sangat baik . Di bantu saat orang tidak tahu cara memesannya / checkout,['SQ'],positif,
+207,ChZDSUhNMG9nS0VJQ0FnSUMzOS1fSlh3EAE,"dimsumnya gurih dan enak banget, mie nya hangat siap saji,",[],positif,"Pujian rasa makanan, di luar cakupan SQ/SA"
+208,ChdDSUhNMG9nS0VMSHJsWXVIdWZ5bWh3RRAB,"layanan sangat cepat, tempat cozy","['SQ', 'SA']",positif,
+209,Ci9DQUlRQUNvZENodHljRjlvT2toVmQzcG1VbUpMVDAxVFgzTkVNRkpCU21GSVNHYxAB,"masaa psen lv 1 sama lv 4 sama aja ga kaya bedanyaa, saya kan pesen lv 4 berharap pedass ehh ga sesuai bgtt lv kok kaya lv 2",['SQ'],negatif,Level pedas tidak sesuai pesanan (reliability)
+210,ChZDSUhNMG9nS0VJQ0FnTUR3c3VlQkh3EAE,saya sebagai driver seneng sama semua menu gacoan tapi saya gasuka kalo waktu ambil orderan pas saya narik itu lamaaa banget kadang bisa sampe 1jam+,['SQ'],negatif,Menu disukai (di luar cakupan) namun dominan keluhan waktu tunggu pengambilan pesanan
+211,ChZDSUhNMG9nS0VOVzh0Tkc4NGFUbFVnEAE,Mie nya dingin pas sampai lokasi,[],negatif,"Kondisi suhu makanan saat pengiriman, di luar cakupan SQ/SA"
+212,Ci9DQUlRQUNvZENodHljRjlvT2s5QllUTkpTelpPV2xoUWIwaExUREJ4YWtaR1dHYxAB,"Pelayanan ramah sigap langsung dibantu
+Cepaat tidak terlalu lamaa
+Tempat bersih nyaman","['SQ', 'SA']",positif,
+213,ChZDSUhNMG9nS0VMMnprNWJhemItSVFREAE,"Kerenn!!
+Futuristik pol.
+Konsepnya beda dari cabang lain, mantap.
+Pelayanan ekstra menyenangkan dan super cepat .
+Antri ga sampai 10 menit.","['SQ', 'SA']",positif,
+214,ChdDSUhNMG9nS0VJQ0FnSUNQcXZycnJBRRAB,"tempat nyaman bersih dan ga gerah..
+crew tanggap oke,","['SQ', 'SA']",positif,
+215,Ci9DQUlRQUNvZENodHljRjlvT2tOb1VGRlVTMk10YURaMVkzUldXblZpWlVkcmVHYxAB,"pelayanan yang ramah, makanan yang cepat disajikan & tempat yang luas dan nyaman.","['SQ', 'SA']",positif,
+216,Ci9DQUlRQUNvZENodHljRjlvT2tGamFGaHljRGx5V25ReWNFZDFUblpFY1VsR1VtYxAB,"Pelayanan lumayan cepat, rasanya konsisten. Apalagi makannya bareng dia jadi makin nikmat 🥰",['SQ'],positif,Rasa di luar cakupan
+217,Ci9DQUlRQUNvZENodHljRjlvT2twa01Gb3hNV1owVkZaWFpGZ3dabTAyZVdsUGRFRRAB,"good service good ambience, LOVE YOU GACOANSSS 😍","['SQ', 'SA']",positif,
+218,ChdDSUhNMG9nS0VJQ0FnSUNmc3JEdzBBRRAB,"Untuk kasir banyak bercanda padahal udah bilang jelas take away sama dine innya , udh salah ngotot
+sama gelas  piring kotorr","['SQ', 'SA']",negatif,
+219,Ci9DQUlRQUNvZENodHljRjlvT2xRd1JFbEZObkpGVkZZME0wUm5jVXBpU1RWa1RsRRAB,masak sepi harus nunggu 30 menit pegawai malah asik becanda,['SQ'],negatif,
+220,Ci9DQUlRQUNvZENodHljRjlvT2s1dlUyaHJlR2xJUW5obGFWOXJZWGhwVnpZM01YYxAB,makanan nya enak dan tidak menunggu lama untuk antri,['SQ'],positif,Makanan di luar cakupan
+221,Ci9DQUlRQUNvZENodHljRjlvT25sQ1dqTTNjSG8zU0VoYVJXUnBkbEI0WDFSMk5uYxAB,"enak mie nya ngga terlalu mateng. pelayanannya cepet, tempatnya bersihh bgt, tempatnya juga colorful terus nyaman juga jd bisa buat chit chat sama temenn","['SQ', 'SA']",positif,Kematangan mie di luar cakupan
+222,Ci9DQUlRQUNvZENodHljRjlvT2psUFpuUjNPREY2TmtsSmJpMXZjakpNWVVFeFVrRRAB,Tempat cukup untuk meluangkan waktu,['SA'],positif,
+223,ChZDSUhNMG9nS0VJQ0FnTUNBcGQyNFJBEAE,"Sangat puas
+Tempat bersih, pelayanan yang cepat dan makanan juga sangat memuaskan","['SQ', 'SA']",positif,Makanan di luar cakupan
+224,Ci9DQUlRQUNvZENodHljRjlvT2trMFVqbEZiSHBWTUVacFMxRjJURVpLYzFCUFIyYxAB,"tempatnya cozy, parkirnya luas, pelayanannya juga lumayan baikkk🤩","['SQ', 'SA']",positif,
+225,Ci9DQUlRQUNvZENodHljRjlvT2t4eWNUaFplREJFUVdKcFYyNW5jMVpwWkZoTE9GRRAB,"rasanya umum kayak mie gacoan lainnya. pertama kesini habis grand opening ada bakpaonya, tapi sekarang sudah tidak tersedia di menu. sayang banget, padahal yang membuat beda dari gacoan tempat lainnya selain tema tempatnya, juga menu bakpaonya",[],negatif,"Fokus keluhan pada ketidaktersediaan menu bakpao; ""tema tempat"" hanya disebut sekilas tanpa evaluasi"
+226,ChZDSUhNMG9nS0VJQ0FnSUN2MUx1cFF3EAE,"Beli di gofood, udah nunggu orderan sejam tau-taunya di cancel.",['SQ'],negatif,Pembatalan pesanan (reliability)
+227,ChZDSUhNMG9nS0VQXy1uSlNINWR2YmN3EAE,"Tempat nyaman pelayanan cepat dan ramah gk sia"" ke gacoan cabang suhat","['SQ', 'SA']",positif,
+228,ChZDSUhNMG9nS0VJQ0FnSUMzd2ZqaVF3EAE,Mienya enak banget ...minesnya kebersihan di bagian area meja,['SA'],negatif,Rasa mie di luar cakupan
+229,Ci9DQUlRQUNvZENodHljRjlvT2xVd1VVcFFRMmxYYmtadWVHNXZhMHhOVjJvMFgzYxAB,Lumayan cepat bikin orderannya 👍🏽👍🏽,['SQ'],positif,
+230,Ci9DQUlRQUNvZENodHljRjlvT21sUWRVUlpXVTFvVG1Zd1RVdFBjblpHTFdSc1drRRAB,"tempat nyaman, pelayanan cepat, karyawan ramah","['SQ', 'SA']",positif,
+231,ChZDSUhNMG9nS0VQMnE3WWZZaVBuM0NnEAE,"tempat nyaman, pelayanan ramah, bintang 5","['SQ', 'SA']",positif,
+232,Ci9DQUlRQUNvZENodHljRjlvT2s5eWFVazNVMU5OVW5waWRVaDJVbU5CWm5GeGFVRRAB,"Utk pelayanan sudah oke, tempat juga lumayan bersih dan nyaman karna luas..banyak kipas angin..cuma sayangnya utk makanannya agak kurang dibanding gacoan outlet lain, udang keju nya disajikan nggak panas, siomay nya kulitnya alot utk level pedas mie nya juga kurang. Semoga bisa diperbaiki kedepannya 👍","['SQ', 'SA']",netral,Pujian pelayanan/tempat berimbang dgn keluhan makanan (di luar cakupan)
+233,ChdDSUhNMG9nS0VJQ0FnTUN3c3RtUjdnRRAB,"Saya sedikit kecewa karna makanan saya salah,yang saya dapatkan dingin semua,saya pesan dan siomay itu dingin kalau es nya masi dingin bagus,pesanan order sama diberikan tidak sama,sangat disayangkan outlet sebesar ini kurang sekali di pelayanan self service,semoga dapat berbenah ya…..",['SQ'],negatif,
+234,Ci9DQUlRQUNvZENodHljRjlvT201ek1pMVRVVGRJYVRsa2NsQllSRkl3TFZsMlduYxAB,"Tempatnya Nyaman, pelayanannya baik dan cepat, gacoan nya beat","['SQ', 'SA']",positif,
+235,ChdDSUhNMG9nS0VQdnMwZXpibjViU3BnRRAB,"Sangat"" worth it dgn hrg segitu bs dpt makanan yg seenak ini, tmpt senyaman ini",['SA'],positif,Harga & rasa di luar cakupan
+236,ChZDSUhNMG9nS0VJQ0FnSUMza2ZqalNREAE,dpt pelayanan yg gak ramah sama sekali🙂🙂🙂,['SQ'],negatif,
+237,ChZDSUhNMG9nS0VJQ0FnSUMzdC1lZEVnEAE,"Makanan nya enakk , terus pelayanan jugaa baik mbak nya sama mas nya",['SQ'],positif,Makanan di luar cakupan
+238,Ci9DQUlRQUNvZENodHljRjlvT21WclRTMXBaWEp1Tld0SVFqQnVaREpEU1RVdGFYYxAB,"Sukak sama udang kejunya..
+Kemarin cobak yg lv 8 pedesnya B aja sih.. masih bisa dinikmati kok.",[],positif,"Rasa & level pedas produk, di luar cakupan SQ/SA"
+239,ChdDSUhNMG9nS0VJQ0FnTURJbG95eDVBRRAB,"SUKAKKK BGTT!!! pelayanannya cepet, mie nya masih anget jugaa, tempatnya nyaman pooolll, sippp bgt yg cabang soehat iniihh🫰🫰","['SQ', 'SA']",positif,
+240,ChdDSUhNMG9nS0VJQ0FnSUNfemFXLXV3RRAB,"Heii sistem self servicenya oke banget, instruksi mudah dipahami, jadi makin cepet juga. Kalau untuk rasa ""yaudah"". Siomay rudalnya literally rasa cabe, kurang gurih dan kurang berdaging. Bapau telur asin yg aku pesen isiannya banyak, dan bapaunya gendut, tapi rasanya kurang oke, fillingnya gaberasa telur asin. Tempat nyaman banget luas banget, bersih, cerah.
+Cobain!!","['SQ', 'SA']",positif,Keluhan rasa siomay/bapau di luar cakupan; sistem & tempat dinilai positif
+241,Ci9DQUlRQUNvZENodHljRjlvT21WSWRHaFBhMHB0VG5aSVQyTjVZMGgwY0RSeU5sRRAB,"tempatnya nyaman, pesen sama ambil makanannya cepet ga nunggu lama jadi ga bakal kelaparan","['SQ', 'SA']",positif,
+242,ChdDSUhNMG9nS0VJblR0ckdvX0xUSHh3RRAB,"Suka suasananyaa, terus antrinya ga lama ga kayak di cabang lain.","['SQ', 'SA']",positif,
+243,ChZDSUhNMG9nS0VJQ0FnSUR2OHRpNGZnEAE,T O P B G T,[],positif,Ekspresi umum tanpa elemen SQ/SA spesifik
+244,Ci9DQUlRQUNvZENodHljRjlvT2xRMk5rZEljRk5oYXpjMVpXdE5UVnAzUmpSd1VYYxAB,"suasananya nyaman ,makanannya yummy lebih enak di gacoan suhat dari pada di gacoan malang lain",['SA'],positif,Rasa makanan di luar cakupan
+245,Ci9DQUlRQUNvZENodHljRjlvT21zeVNHeGtTakpIVlRsek5GTmhjVXRuYm1OcWIyYxAB,"pegawainya ramah, tempatnya enak buat makan, dan makanannya enak","['SQ', 'SA']",positif,Rasa makanan di luar cakupan
+246,ChZDSUhNMG9nS0VJQ0FnTUNndk9Ldk9REAE,"Gacoan dengan versi baru, menu lebiu banyak,konsep open kitchen dan self service. Kita pertama pesan gak langsung duduk tp langsung antri ambil pesananya,jadi cepat selesai. Lalu disini ada 2 lantai. Tempatnya cakep2. Gacoannya enak seperti biasanya apalagi paonya.","['SQ', 'SA']",positif,Menu & rasa di luar cakupan
+247,ChZDSUhNMG9nS0VJQ0FnTURnd3ZPbmJBEAE,"Manajemen antrian sangat buruk dibandingkan cabang yang lain, inovatif tapi tidak efisien",['SQ'],negatif,
+248,Ci9DQUlRQUNvZENodHljRjlvT2pkTWVraHFkMGt6TVY5UVRtUnVlWEZ3UWs1RVJsRRAB,"Barusan beli es gobak sodor, strawberry nya 90% hampir busuk, masa customer dikasi produk busuk.",[],negatif,"Keluhan kualitas produk (hampir busuk), di luar cakupan SQ/SA"
+249,Ci9DQUlRQUNvZENodHljRjlvT2twRVZFTnpZV1JoU0dVMlUyTkJkWE0zUzNweFZXYxAB,Mienya enak kecil-kecil penanganan cepat dan dikasih pengarahan tentang pengambilan makanan,['SQ'],positif,Rasa & ukuran mie di luar cakupan
+250,Ci9DQUlRQUNvZENodHljRjlvT21ST1NtdE1PVkpXVkhGc09ITTFRVFZaWVdSM1NVRRAB,Lebih konsisten dari teksture mie nya,[],positif,"Konsistensi tekstur produk, di luar cakupan SQ/SA"
